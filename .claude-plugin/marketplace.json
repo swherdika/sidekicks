@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sidekicks",
+  "description": "AI sidekicks for Scrum in Claude Code.",
+  "owner": {
+    "name": "sidekicks"
+  },
+  "plugins": [
+    {
+      "name": "sidekicks",
+      "description": "Role agents, human gates and project setup for Scrum with AI agents.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
