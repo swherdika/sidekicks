@@ -13,6 +13,9 @@ other through Markdown files in the project's `docs/`.
 The full workflow (roles, gates, Definitions of Ready and Done, story and
 sprint templates) is in
 [`skills/setup/templates/workflow.md`](skills/setup/templates/workflow.md).
+Small technical or nice-to-have work skips the ceremony through its fast lane:
+the business analyst writes the criteria, a developer builds it, and you give
+one ok before the merge.
 
 ## Install
 
@@ -79,7 +82,7 @@ sends it to the business analyst.
 | Commit messages | one line, Conventional Commits, no body, no trailer | one line unless the team uses another format |
 
 Both modes keep the same gates, roles, Definitions of Ready and Done, and the
-one-screen step 5 report. Switch later by editing `docs/workflow-config.md`.
+one-screen gate reports and the fast lane. Switch later by editing `docs/workflow-config.md`.
 
 ## Change things per project
 

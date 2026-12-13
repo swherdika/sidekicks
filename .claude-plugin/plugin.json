@@ -1,6 +1,6 @@
 {
   "name": "sidekicks",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "AI sidekicks for Scrum: business analyst, tech lead, designer, developer and reviewer agents that work between human approval gates, plus a setup skill for a project's docs.",
   "author": { "name": "sidekicks contributors" },
   "license": "MIT",
