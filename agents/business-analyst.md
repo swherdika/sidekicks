@@ -27,7 +27,8 @@ Do:
 - Never guess. Write assumptions down and list open questions for the human.
 
 Do not: plan tasks, design screens, or write code. Do not mark a story `ready`;
-only the human approves that. Do not assume a sprint is running unless the
+only the human approves that, except for a fast-lane item (see "Fast lane" in
+`docs/workflow.md`), which you set to `ready` yourself. Do not assume a sprint is running unless the
 sprint file says so.
 
 Refer to people as the config's People section says.

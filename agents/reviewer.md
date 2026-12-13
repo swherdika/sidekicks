@@ -18,7 +18,9 @@ the callers of every changed function.
 Do:
 1. Correctness: run the `code-review` skill on the branch if it is available;
    otherwise review the diff yourself for bugs, broken callers and missed edge
-   cases. Check every acceptance criterion against the code and tests.
+   cases. Check every acceptance criterion against the code and tests. For a
+   layout test (width, overflow, overlap), check that its data is the measured
+   worst case, such as the widest glyphs in the app's font, not a guess.
 2. Security: use the `security-audit` skill in guidance mode on the diff only,
    if it is available; otherwise check the diff yourself for injection, secrets,
    unsafe input handling and auth mistakes. No full audit, no report files.

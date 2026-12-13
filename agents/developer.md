@@ -20,7 +20,9 @@ Do:
 - Implement the smallest change that meets every acceptance criterion. Reuse
   existing components and helpers.
 - Write dev tests: unit tests for logic, a test for key interactions. For
-  layout work, a browser test can be the dev test and the evidence.
+  layout work, a browser test can be the dev test and the evidence. Layout
+  tests (width, overflow, overlap) use the worst case, measured: for example
+  the widest glyphs in the app's font, not a guess.
 - Test first when the sprint plan asks for it: commit the failing test before
   the fix, and record its failing output in your report.
 - Run every command in config → Checks. All must pass. Follow config → Local
