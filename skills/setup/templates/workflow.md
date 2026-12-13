@@ -31,7 +31,8 @@ this file and the config differ, the config wins.
 | 6 Review + retro | none | the orchestrator summarises |
 
 - **Gates (◆):** no agent moves past a gate without the human's explicit
-  approval in chat.
+  approval in chat. Every gate report fits on one screen: a table, the order,
+  the main risk and the decisions to make. The detail stays in the file.
 - **Handoffs go through files** in `docs/`, never through one agent's summary
   of another's work.
 - **Standing rules live in the agent definitions and the config**, so a brief
@@ -57,8 +58,28 @@ this file and the config differ, the config wins.
 - Timebox: config → Sprint length (default **1 week**). Finished early? Still
   do review + retro, then start the next sprint.
 - Nothing new enters a running sprint. New ideas go to the backlog.
+  Exception: a defect found in a running story's own area may join that story
+  as a new acceptance criterion if the human says so. The story's stop rule
+  still applies, and the change is logged in `Retro notes`.
 - Story size: **S** (small tweak or bug), **M** (a screen or flow), **L** (a
   feature; split it if you can).
+
+## Fast lane — small technical or nice-to-have work
+
+For an S item with no product decision in it: a nice-to-have from a review, a
+test or CI fix, a small technical change. The full flow is for features.
+- No refinement gate, no planning, no design, no sprint needed. Not discussed
+  in chat beyond one line.
+- `business-analyst` writes the story with acceptance criteria straight to
+  `ready`; `developer` builds it on its own branch with its test; every
+  command in config → Checks passes, and CI on the branch if the project has
+  CI.
+- No reviewer pass, unless the change touches stored data, money or security.
+- One gate: the orchestrator reports in a few lines (what changed, evidence,
+  commits) and, after the human's ok, merges or opens the MR as config → Git
+  says. Several fast-lane items share one report.
+- An item that turns out to need a product decision leaves the fast lane and
+  takes the normal flow.
 
 ## The flow
 
@@ -103,6 +124,10 @@ this file and the config differ, the config wins.
   from the design; writes dev tests for logic (unit) and key interactions;
   small commits; runs every command in config → Checks. Big technical choice →
   ask the human, then record it in `docs/design.md`.
+- Test first, when the plan asks for it: the failing test is committed alone,
+  before the fix. The human may waive it for a one-line CSS fix whose bug was
+  measured once in the browser; the developer and reviewer then measure the fix
+  once instead.
 - Orchestrator, at the start of every session: reads the sprint file and
   reports *done / next / blockers*, and adds one line to `Progress log`. Not a
   meeting: a new session starts with no memory, and this line tells it where
